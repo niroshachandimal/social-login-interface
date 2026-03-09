@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+}
+
+.column1 {
+    min-width: 684px;
+    min-height: 762px;
+}
+
+.column2 {
+    min-width: 682px;
+    min-height: 762px;
+}
+
+.form-container{
+    width: 380px;
+    height: 650px;
+    text-align: center;
+    padding: 120px 0;
+    margin: auto;
+}
+
+form .input1 {
+    width: 365px;
+    height: 50px;
+    margin: 10px ;
+    padding: 0 10px;
+   border:none ;
+    border-radius: 16px;
+    background-color: #F3F1FF;
+}
+
+.mailbtns{
+    display: flex;
+    background-color: ghostwhite;
+    margin: 20px ;
+    width: 366px;
+    height: 51px;
+    border-radius: 12px;
+    border-color: black;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial;
+    font-size: 12px;
+    cursor: pointer;   
+}
+
